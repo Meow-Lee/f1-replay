@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-public/
+data/
+*.log
+.env*
+.claude/
+__pycache__/
+
+# 따로 관리하는 자료
+src/radio/
